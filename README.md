@@ -1,11 +1,10 @@
 Hi, I'm Seshu K 👋
 
-DevOps Engineer & SRE, 6+ years working across Azure. I keep production systems up and predictable - automating CI/CD pipelines, provisioning infrastructure with ARM templates, and figuring out what broke when things don't behave.
+DevOps Engineer & SRE with 6+ years working across Azure. I keep production systems up and predictable - automating CI/CD pipelines, provisioning infrastructure with ARM templates, and figuring out what broke when things don't behave.
 
-Currently finishing an MSc in DevOps at Technological University Dublin, and looking for DevOps Engineer, Platform Engineer, SRE, Infrastructure Engineer, or Cloud Engineer roles across Ireland.
+Completed an MSc in Computing with DevOps at Technological University Dublin, and looking for DevOps Engineer, Platform Engineer, SRE, Infrastructure Engineer, or Cloud Engineer roles across Ireland.
 
-Stack I work in: Azure DevOps · ARM Templates · PowerShell · Azure Monitor · Databricks
+Core stack: Azure DevOps · ARM Templates · PowerShell · Azure Monitor · Databricks
+Hands-on & labs: Terraform · Kubernetes (AKS/GKE) · Helm · Argo CD · GitHub Actions
 
-Currently building depth in: Terraform · Kubernetes/AKS
-
-What's here: A mix of personal projects and infrastructure-as-code experiments, plus coursework from my MSc - mostly things I built to actually understand how they work.
+What's here: A mix of personal projects, infrastructure-as-code setups, and coursework/research from my MSc - mostly things I built to actually understand how they work under the hood.
